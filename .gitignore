@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (too large for GitHub)
+dataset/
+
+# Training outputs
+runs/
+logs/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Super resolution outputs
+*.png
+*.jpg
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
