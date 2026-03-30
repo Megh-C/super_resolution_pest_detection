@@ -31,13 +31,13 @@ dataset/yolo_dataset2/images/
 dataset/yolo_dataset2/labels/
 dataset/experiment2/hr/
 dataset/experiment2/lr/
-dataset/experiment2/sr/
 dataset/experiment2/lr_remaining/
 dataset/experiment2/images/
 dataset/experiment2/labels/
 dataset/experiment_useless/
 
-# ========== KEEP IMPORTANT YAML CONFIGS ==========
+# ========== KEEP IMPORTANT YAML CONFIGS & SR FOLDER FOR TESTING ==========
+!dataset/experiment2/sr/
 !dataset/hr_eval.yaml
 !dataset/lr_eval.yaml
 !dataset/sr_eval.yaml
