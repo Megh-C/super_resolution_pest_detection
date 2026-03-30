@@ -1,0 +1,33 @@
+path: dataset/yolo_dataset2
+
+train: images/train
+val: images/val
+
+nc: 25
+
+names:
+  - class_014
+  - class_015
+  - class_016
+  - class_018
+  - class_022
+  - class_023
+  - class_024
+  - class_025
+  - class_026
+  - class_038
+  - class_039
+  - class_040
+  - class_046
+  - class_047
+  - class_048
+  - class_049
+  - class_050
+  - class_051
+  - class_052
+  - class_067
+  - class_068
+  - class_070
+  - class_071
+  - class_087
+  - class_102

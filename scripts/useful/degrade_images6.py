@@ -4,8 +4,8 @@ import random
 import albumentations as A
 from tqdm import tqdm
 
-INPUT_DIR = "dataset/experiment/HR"
-OUTPUT_DIR = "dataset/experiment/LR"
+INPUT_DIR = "dataset/experiment2/hr"
+OUTPUT_DIR = "dataset/experiment2/lr"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

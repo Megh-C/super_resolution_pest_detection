@@ -1,35 +1,79 @@
-# Python
+# ========== PYTHON ==========
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
 
-# Virtual environment
+# ========== VIRTUAL ENVIRONMENTS ==========
 venv/
-.env/
+env/
+ENV/
+.venv
+.env
 
-# Jupyter
+# ========== JUPYTER ==========
 .ipynb_checkpoints/
+*.ipynb
 
-# Dataset (too large for GitHub)
-dataset/
+# ========== LARGE DATASET FILES ==========
+dataset/ip102_detection/images/
+dataset/ip102_detection/annotations/
+dataset/ip102_filtered/images/
+dataset/ip102_filtered/annotations/
+dataset/yolo_dataset_useless/
+dataset/yolo_dataset2/images/
+dataset/yolo_dataset2/labels/
+dataset/experiment2/hr/
+dataset/experiment2/lr/
+dataset/experiment2/sr/
+dataset/experiment2/lr_remaining/
+dataset/experiment2/images/
+dataset/experiment2/labels/
+dataset/experiment_useless/
 
-# Training outputs
+# ========== KEEP IMPORTANT YAML CONFIGS ==========
+!dataset/hr_eval.yaml
+!dataset/lr_eval.yaml
+!dataset/sr_eval.yaml
+!dataset/yolo_dataset2/dataset.yaml
+
+# ========== TRAINING & PREDICTION OUTPUTS ==========
 runs/
 logs/
+*.png
+*.jpg
+*.jpeg
 
-# Model weights
+# ========== MODEL WEIGHTS ==========
 *.pt
 *.pth
 *.ckpt
 
-# Super resolution outputs
-*.png
-*.jpg
+# ========== GENERATED FILES ==========
+scripts/useful/ip102_class_distribution.csv
+scripts/useful/valid_classes.txt
+*.csv
+*.log
+*.tmp
 
-# VSCode
+# ========== IDE & EDITORS ==========
 .vscode/
-
-# OS files
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ========== OS FILES ==========
+.DS_Store
+Thumbs.db
+.directory
