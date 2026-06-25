@@ -1,31 +1,33 @@
-path: dataset/experiment2
+path: dataset/test_sets/sr
 
-train: ../yolo_dataset2/images/train
-val: images/sr_val
+train: images
+val:   images
+
+nc: 25
 
 names:
-  0: class_014
-  1: class_015
-  2: class_016
-  3: class_018
-  4: class_022
-  5: class_023
-  6: class_024
-  7: class_025
-  8: class_026
-  9: class_038
-  10: class_039
-  11: class_040
-  12: class_046
-  13: class_047
-  14: class_048
-  15: class_049
-  16: class_050
-  17: class_051
-  18: class_052
-  19: class_067
-  20: class_068
-  21: class_070
-  22: class_071
-  23: class_087
-  24: class_102
+  - class_014
+  - class_015
+  - class_016
+  - class_018
+  - class_022
+  - class_023
+  - class_024
+  - class_025
+  - class_026
+  - class_038
+  - class_039
+  - class_040
+  - class_046
+  - class_047
+  - class_048
+  - class_049
+  - class_050
+  - class_051
+  - class_052
+  - class_067
+  - class_068
+  - class_070
+  - class_071
+  - class_087
+  - class_102

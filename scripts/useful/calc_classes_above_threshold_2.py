@@ -1,35 +1,22 @@
 """
 Goal:
 Determine how many classes have >= threshold number of images.
-
-Filename format:
-IPxxxYYYYYYY.jpg
-
-xxx = class ID
+Reads from the CSV produced by count_image_per_class1.py.
 """
 
-import os
-from collections import defaultdict
+import csv
 
 # =============================
-IMAGE_DIR = "dataset/ip102_detection/images"
+CSV_PATH = "scripts/useful/ip102_class_distribution.csv"
 THRESHOLD = 200
 # =============================
 
-class_counts = defaultdict(int)
+class_counts = {}
 
-# Count images per class
-for filename in os.listdir(IMAGE_DIR):
-
-    if not filename.lower().endswith((".jpg", ".jpeg", ".png")):
-        continue
-
-    if not filename.startswith("IP"):
-        continue
-
-    class_id = filename[2:5]
-
-    class_counts[class_id] += 1
+with open(CSV_PATH, "r") as f:
+    reader = csv.DictReader(f)
+    for row in reader:
+        class_counts[row["class_id"]] = int(row["num_images"])
 
 
 # Split classes by threshold

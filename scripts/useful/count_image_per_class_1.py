@@ -1,6 +1,6 @@
 """
 Goal:
-Count number of images per class in the IP102 test images folder.
+Count number of images per class in the IP102_detection images folder.
 
 Filename format:
 IPxxxYYYYYYY.jpg
@@ -16,7 +16,7 @@ import os
 from collections import defaultdict
 import csv
 
-# ===== CHANGE THIS PATH =====
+
 IMAGE_DIR = "dataset/ip102_detection/images"
 
 # ============================

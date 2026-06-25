@@ -19,48 +19,39 @@ ENV/
 
 # ========== JUPYTER ==========
 .ipynb_checkpoints/
-*.ipynb
 
-# ========== LARGE DATASET FILES ==========
-dataset/ip102_detection/images/
-dataset/ip102_detection/annotations/
-dataset/ip102_filtered/images/
-dataset/ip102_filtered/annotations/
-dataset/yolo_dataset_useless/
-dataset/yolo_dataset2/images/
-dataset/yolo_dataset2/labels/
-dataset/experiment2/hr/
-dataset/experiment2/lr/
-dataset/experiment2/lr_remaining/
-dataset/experiment2/images/
-dataset/experiment2/labels/
-dataset/experiment_useless/
-
-# ========== KEEP IMPORTANT YAML CONFIGS & SR FOLDER FOR TESTING ==========
-!dataset/experiment2/sr/
-!dataset/hr_eval.yaml
-!dataset/lr_eval.yaml
-!dataset/sr_eval.yaml
-!dataset/yolo_dataset2/dataset.yaml
-
-# ========== TRAINING & PREDICTION OUTPUTS ==========
-runs/
-logs/
-*.png
-*.jpg
-*.jpeg
+# ========== LARGE DATASETS ==========
+dataset/ip102_detection/
+dataset/ip102_filtered/
+dataset/experiment/
+dataset/test_sets/
+dataset/yolo_dataset/images/
+dataset/yolo_dataset/labels/
 
 # ========== MODEL WEIGHTS ==========
 *.pt
 *.pth
 *.ckpt
+models/
 
-# ========== GENERATED FILES ==========
-scripts/useful/ip102_class_distribution.csv
-scripts/useful/valid_classes.txt
-*.csv
+# ========== YOLO RUN OUTPUTS ==========
+runs/detect/predict/
+runs/detect/test_hr/
+runs/detect/test_lr/
+runs/detect/test_sr/
+
+# ========== IMAGES (bulk dataset images) ==========
+# Ignore raw images everywhere but keep comparison result graphs
+*.jpg
+*.jpeg
+*.png
+!new_comparison_final/*.png
+!old_comparisions_final/*.png
+
+# ========== LOGS & TEMP ==========
 *.log
 *.tmp
+*.csv
 
 # ========== IDE & EDITORS ==========
 .vscode/
@@ -68,12 +59,10 @@ scripts/useful/valid_classes.txt
 *.swp
 *.swo
 *~
-.DS_Store
-Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
-# ========== OS FILES ==========
+# ========== OS ==========
 .DS_Store
 Thumbs.db
 .directory
