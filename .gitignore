@@ -20,13 +20,15 @@ ENV/
 # ========== JUPYTER ==========
 .ipynb_checkpoints/
 
+# ========== CLAUDE CODE ==========
+.claude/
+
 # ========== LARGE DATASETS ==========
 dataset/ip102_detection/
 dataset/ip102_filtered/
 dataset/experiment/
 dataset/test_sets/
-dataset/yolo_dataset/images/
-dataset/yolo_dataset/labels/
+dataset/yolo_dataset/
 
 # ========== MODEL WEIGHTS ==========
 *.pt
@@ -35,10 +37,7 @@ dataset/yolo_dataset/labels/
 models/
 
 # ========== YOLO RUN OUTPUTS ==========
-runs/detect/predict/
-runs/detect/test_hr/
-runs/detect/test_lr/
-runs/detect/test_sr/
+runs/
 
 # ========== IMAGES (bulk dataset images) ==========
 # Ignore raw images everywhere but keep comparison result graphs
